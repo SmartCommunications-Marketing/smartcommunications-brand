@@ -760,6 +760,37 @@ main { display: block; }
 .inv-feat img { display: block; width: 100%; height: auto; }
 .inv-photos { margin-top: 10px; gap: 12px; grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .inv-ppt { margin-top: 10px; max-width: 560px; }
+
+/* ---- Innovate 2027 logo: versions and in-context mock-ups ------------------------------------ */
+.inv-subhead .pill { margin-left: 8px; vertical-align: middle; }
+.inv27-logos, .inv27-ctx { margin-top: 14px; }
+.inv-logo--navy .inv-logo__stage { background: var(--sc-industry-darker); }
+.inv27-ctx figcaption { padding-bottom: 16px; }
+.inv27-ctx .inv-logo__actions { padding-top: 0; }
+.inv27-rules { margin-top: 20px; }
+.inv27-mock { position: relative; display: flex; flex-direction: column; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1px solid var(--line-card); }
+.inv27-mock__line { display: block; height: 8px; width: 86%; border-radius: 4px; background: var(--sc-hawkes-light); }
+.inv27-mock__line--head { height: 14px; width: 62%; background: var(--sc-hawkes); }
+.inv27-mock__line--short { width: 48%; }
+/* page on white */
+.inv27-mock--page { gap: 10px; padding: 16px 20px; background: #fff; }
+.inv27-mock__bar { display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px; margin-bottom: 4px; border-bottom: 1px solid var(--line-card); }
+.inv27-mock__bar img { height: 30px; width: auto; }
+.inv27-mock__nav { width: 34%; height: 8px; border-radius: 4px; background: var(--sc-hawkes-light); }
+.inv27-mock__btn { width: 104px; height: 24px; margin-top: auto; border-radius: 6px; background: var(--sc-ui-blue); }
+/* slide on the event navy */
+.inv27-mock--slide { align-items: center; justify-content: center; gap: 18px; background: var(--sc-industry-darker); }
+.inv27-mock--slide img { width: 52%; height: auto; }
+.inv27-mock__line--dark { width: 30%; background: var(--sc-industry-dark); }
+/* white logo over a photo */
+.inv27-mock--photo { align-items: center; justify-content: center; background: var(--sc-industry-darker); }
+.inv27-mock__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; opacity: 0.55; } /* bottom crop hides the photo's own logo bar */
+.inv27-mock__logo { position: relative; width: 48%; height: auto; }
+/* one-color badge */
+.inv27-mock--badge { align-items: center; justify-content: center; background: var(--sc-hawkes-lighter); }
+.inv27-mock__card { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 36%; aspect-ratio: 4 / 5; padding: 12% 6% 0; border-radius: 8px; background: #fff; box-shadow: 0 1px 0 var(--line-card), 0 0 0 1px var(--line-card); }
+.inv27-mock__card img { width: 94%; height: auto; margin-bottom: 8px; }
+.inv27-mock__card .inv27-mock__line { height: 6px; }
 @media (max-width: 1000px) { .inv-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } .inv-photo-dl { grid-column: 1 / -1; } }
 .inv-photos img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-tile); }
 

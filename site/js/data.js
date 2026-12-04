@@ -7,6 +7,9 @@
 window.SC_LINKS = {
   imageLibrary: null,
   innovatePpt: null,
+  // Innovate 2027 logo folders on SharePoint (Logo V2 (Teal)): Illustrator masters plus SVG and PNG
+  innovate2027LogoRgb: "https://scsaas.sharepoint.com/:f:/r/sites/marketingcontent/Shared%20Documents/Marketing%20Communications/Design/Design%20projects/INNOVATE/2027/Logos/Logo%20V2%20(Teal)/RGB?d=w52db6f88944446859e49a4f13af64ec5&csf=1&web=1&e=k3a9yd",
+  innovate2027LogoCmyk: "https://scsaas.sharepoint.com/:f:/r/sites/marketingcontent/Shared%20Documents/Marketing%20Communications/Design/Design%20projects/INNOVATE/2027/Logos/Logo%20V2%20(Teal)/CMYK?d=wa8247a2a604648d68e684642def893e3&csf=1&web=1&e=Aty6Zb",
   pptToolkit: null,
   backdrop8x10Screen: null,
   backdrop8x10NoScreen: null,
