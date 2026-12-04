@@ -1,4 +1,6 @@
-.claude/
+.claude/*
+!.claude/launch.json
+!.claude/skills/
 .DS_Store
 __pycache__/
 REVIEW-NOTES.md

@@ -60,6 +60,7 @@ Stylesheets and scripts are loaded with a version tag, for example `css/site.css
 | Brand updates the prompt builder passes to AI agents | `site/prompts/brand-updates.js` (`window.SC_BRAND_UPDATES`): add new entries at the top |
 | How prompts adapt to Claude vs. other AI assistants | `site/prompts/assistant.js` |
 | Local preview server | `tools/serve.py` |
+| Team setup and publish steps for Claude Code | `.claude/skills/brand-guide-setup/SKILL.md` and `.claude/skills/brand-guide-publish/SKILL.md` (`/brand-guide-setup`, `/brand-guide-publish`). The team's how-to doc, "Brand Guide: Editing with Claude Code and GitHub", walks people through the same steps; keep them in step. |
 
 Section anchors in `index.html`: `#logo`, `#product-logos`, `#color`, `#typography`, `#iconography`, `#images`, `#voice`, `#events`, `#sub-brands`, `#templates`, `#prompts`, `#guides`. Each brand section is a `.section__card` with a matching `…-panel` body.
 
