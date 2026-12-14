@@ -761,48 +761,11 @@ main { display: block; }
 .inv-photos { margin-top: 10px; gap: 12px; grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .inv-ppt { margin-top: 10px; max-width: 560px; }
 
-/* ---- Innovate 2027 logo: versions and in-context mock-ups ------------------------------------ */
+/* ---- Innovate 2027 logo: versions, stencil and rules ------------------------------------ */
 .inv-subhead .pill { margin-left: 8px; vertical-align: middle; }
-.inv27-logos, .inv27-ctx { margin-top: 14px; }
+.inv27-logos { margin-top: 14px; }
 .inv-logo--navy .inv-logo__stage { background: var(--sc-industry-darker); }
-.inv27-ctx figcaption { padding-bottom: 16px; }
-.inv27-ctx .inv-logo__actions { padding-top: 0; }
 .inv27-rules { margin-top: 20px; }
-.inv27-mock { position: relative; display: flex; flex-direction: column; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1px solid var(--line-card); }
-.inv27-mock__line { display: block; height: 8px; width: 86%; border-radius: 4px; background: var(--sc-hawkes-light); }
-.inv27-mock__line--short { width: 48%; }
-/* page on white */
-/* email on a light background: a centered email with a logo header, cut off at the bottom like a preview */
-.inv27-mock { container-type: inline-size; }
-.inv27-mock--email { align-items: center; padding-top: 6%; background: var(--sc-hawkes-lighter); }
-.inv27-email { display: flex; flex-direction: column; width: 62%; flex: 1; border-radius: 6px 6px 0 0; background: #fff; box-shadow: 0 0 0 1px var(--line-card), 0 6px 18px rgba(3, 16, 44, 0.08); }
-.inv27-email__head { display: grid; place-items: center; padding: 7% 0 6%; border-bottom: 1px solid var(--line-card); }
-.inv27-email__head img { width: 46%; height: auto; }
-.inv27-email__body { display: flex; flex-direction: column; align-items: center; gap: 1.6cqw; padding: 6% 9% 0; text-align: center; }
-.inv27-email__title { font-weight: 700; font-size: clamp(9px, 3cqw, 15px); line-height: 1.2; color: var(--text-strong); }
-.inv27-email__body .inv27-mock__line { height: 1.4cqw; width: 100%; }
-.inv27-email__body .inv27-mock__line--short { width: 70%; }
-.inv27-email__btn { margin-top: 1.2cqw; padding: 1.2cqw 3cqw; border-radius: 4px; font-weight: 500; font-size: clamp(7px, 2cqw, 11px); color: var(--sc-ui-blue); background: #fff; box-shadow: inset 0 0 0 1px var(--sc-ui-blue); }
-
-/* PowerPoint on a navy background: slide thumbnails beside the current slide */
-.inv27-mock--deck { flex-direction: row; align-items: center; gap: 4%; padding: 0 5%; background: var(--sc-hawkes-light); }
-.inv27-deck__thumbs { display: flex; flex-direction: column; gap: 5cqw; width: 15%; }
-.inv27-deck__thumb { display: block; aspect-ratio: 16 / 9; border-radius: 2px; background: linear-gradient(var(--sc-hawkes), var(--sc-hawkes)) 14% 26% / 56% 10% no-repeat, #fff; box-shadow: 0 0 0 1px var(--line-card); }
-.inv27-deck__thumb.is-current { background: var(--sc-industry-darker); box-shadow: 0 0 0 2px var(--sc-ui-blue); }
-.inv27-deck__slide { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3cqw; flex: 1; aspect-ratio: 16 / 9; border-radius: 3px; background: var(--sc-industry-darker); box-shadow: 0 6px 18px rgba(3, 16, 44, 0.2); }
-.inv27-deck__slide img { width: 52%; height: auto; }
-.inv27-deck__title { font-size: clamp(8px, 2.4cqw, 13px); letter-spacing: 0.04em; color: var(--text-on-dark-muted); }
-.inv27-deck__num { position: absolute; right: 4%; bottom: 5%; font-size: clamp(6px, 1.6cqw, 9px); color: var(--text-on-dark-muted); }
-
-/* white logo over a photo */
-.inv27-mock--photo { align-items: center; justify-content: center; background: var(--sc-industry-darker); }
-.inv27-mock__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; opacity: 0.55; } /* bottom crop hides the photo's own logo bar */
-.inv27-mock__logo { position: relative; width: 52%; height: auto; }
-/* one-color badge */
-.inv27-mock--badge { align-items: center; justify-content: center; background: var(--sc-hawkes-lighter); }
-.inv27-mock__card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; width: 62%; aspect-ratio: 16 / 10; padding: 0 8%; border-radius: 8px; background: #fff; box-shadow: 0 1px 0 var(--line-card), 0 0 0 1px var(--line-card); }
-.inv27-mock__card img { width: 78%; height: auto; margin-bottom: 8px; }
-.inv27-mock__card .inv27-mock__line { height: 6px; }
 @media (max-width: 1000px) { .inv-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } .inv-photo-dl { grid-column: 1 / -1; } }
 .inv-photos img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-tile); }
 
