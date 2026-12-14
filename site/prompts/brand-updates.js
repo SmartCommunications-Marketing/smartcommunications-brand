@@ -6,11 +6,11 @@ window.SC_BRAND_UPDATES = {
   // the Claude brand kit release the team has: the default "last updated" date
   kitDate: "2026-11-16",
   updates: [
+    { date: "2026-12-14", text: "Segoe UI is for PowerPoint, Word and Excel files. Proxima Nova is for designed PDFs, print and video. Roboto is for product, website, social and ads." },
     { date: "2026-12-10", text: "The earlier Innovate27 logo with the gold sun is retired. Use only the 2027 Innovate logo with the outline clouds and teal \u201c27\u201d, and don't use sun gold on Innovate materials." },
     { date: "2026-12-10", text: "The Word template is now the 2026 Smart Communications report and statement of work template (cover page, contents, heading styles and tables). It replaces the letterhead template. Start Word documents from it." },
     { date: "2026-12-10", text: "Innovate 2027 has a stencil logo for coffee stencils, cut vinyl, engraving and other one-color items. Send makers the stencil PDF." },
     { date: "2026-11-19", text: "AI writes the words; the creative team makes public-facing visuals." },
-    { date: "2026-11-19", text: "There is now a Word letterhead template for business letters. Start letters from it." },
     { date: "2026-11-17", text: "Innovate27 location photos come finished, with the Innovate27 bar, logo and color treatment. Use those versions, not plain city photos." },
     { date: "2026-11-16", text: "Conversation Cloud is retired. Say “the Smart Communications platform” or name the product. Don't use the Conversation Cloud logo or the cloud motif." },
     { date: "2026-11-16", text: "Don't use raw stock photos. Use finished, approved backgrounds only." },
