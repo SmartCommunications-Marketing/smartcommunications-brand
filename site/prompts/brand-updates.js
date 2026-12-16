@@ -4,7 +4,7 @@
    Add new entries at the top: date (YYYY-MM-DD) and one plain sentence or two. Keep them to rules an AI needs. */
 window.SC_BRAND_UPDATES = {
   // the Claude brand kit release the team has: the default "last updated" date
-  kitDate: "2026-11-16",
+  kitDate: "2026-12-16",
   updates: [
     { date: "2026-12-14", text: "There is now a Word proposal template for SmartSTART and implementation proposals. Start proposals from it and replace everything in [brackets]." },
     { date: "2026-12-14", text: "Segoe UI is for PowerPoint, Word and Excel files. Proxima Nova is for designed PDFs, print and video. Roboto is for product, website, social and ads." },
