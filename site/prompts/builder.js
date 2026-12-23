@@ -216,7 +216,7 @@
     const v = {};
     t.fields.forEach((f) => { v[f[0]] = value(f); });
     v.proof = (state.values.proof || "").trim() || "[PROOF POINTS]";
-    const head = c ? AI.skillsLine(["smart-communications-brand"].concat(t.skills.filter((s) => s !== "brand").map((s) => "smart-communications-" + s)))
+    const head = c ? AI.skillsLine(["brand"].concat(t.skills.filter((s) => s !== "brand")))
       : AI.brand;
     const who = `I'm in ${(state.values.role || "").trim() || "[ROLE]"} at Smart Communications.`;
     return [head].concat(updateLines(), [who], t.build(v, c).filter(Boolean)).join("\n");

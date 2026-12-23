@@ -17,6 +17,11 @@
     "- Write the words; don't create images or graphics for anything public-facing: the creative team designs those. PowerPoint and Word files use the approved templates and Segoe UI (Industry Blue Darker #03102C, Dodger Blue #0094FF).",
   ].join("\n");
 
+  // The Claude skills were renamed in December 2026. Prompts give the new name, plus the old one for anyone
+  // who still has the earlier kit. Set OLD_NAMES to false once everyone has the sc-brand-* skills.
+  const OLD_NAMES = true;
+  const SKILLS = { brand: "sc-brand-guidelines", copy: "sc-brand-copy", ppt: "sc-brand-powerpoint" };
+
   // Claude-skill steps in the library prompts, and what they become for other assistants
   const SWAPS = [
     [/, and which Smart Communications skill would produce it/g, ", and the format it needs"],
@@ -57,7 +62,7 @@
     },
     onChange(fn) { listeners.push(fn); },
     adapt,
-    skillsLine: (skills) => `Smart Communications task. Use the ${skills.join(", ")} skills.`,
+    skillsLine: (skills) => `Smart Communications task. Use the ${skills.map((s) => SKILLS[s]).join(" and ")} skills${OLD_NAMES ? ` (or, if those aren't installed, ${skills.map((s) => "smart-communications-" + s).join(" and ")})` : ""}.`,
     brand: BRAND,
   };
 })();
